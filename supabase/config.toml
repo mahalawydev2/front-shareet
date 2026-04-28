@@ -1,0 +1,4 @@
+project_id = "ojvsvltfbhxsjotarbsj"
+
+[functions.analyze-showtime-image]
+verify_jwt = false
